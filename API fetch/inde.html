@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: antiquewhite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+            align-items: center;
+        }
+        .box{
+            /* height: 18rem;
+            width: 35rem; */
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+             gap: 2rem;
+        }
+        img{
+            height: 18rem;
+            width: 15rem;
+            border: 1px solid black;
+            object-fit: cover;
+           
+                 
+        } 
+        .btn{
+            display: flex;
+            gap: 10rem;
+            height: 2rem;
+        }       
+    </style>
+</head>
+<body>
+    <h1>Fetching API</h1>
+    <div class="box">
+        <img id="cat-img">
+        <img id="cat-img1">
+        <img id="cat-img2">
+
+    </div>
+    <div class="btn">
+        <button id="btn1" style="background-color: rgb(11, 220, 220);">Load Cat1</button>
+        <button id="btn2" style="background-color: rgb(11, 220, 220);">Load Cat2</button>
+        <button id="btn3" style="background-color: rgb(11, 220, 220);">Load Cat3</button>
+    </div>
+
+    
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>

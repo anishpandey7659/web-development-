@@ -1,0 +1,92 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: bisque;
+}
+h1{
+    background-color: rgb(21, 6, 48);
+    color: aliceblue;
+    height: 4rem;
+    text-align: center;
+    line-height: 4rem;
+}
+
+
+.choice{
+    height: 165px;
+    width: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #fff; */
+
+}
+.choice:hover{
+    /* opacity: 0.4; */
+    cursor: pointer;
+    background-color: rgba(22, 2, 2);
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+#user-score,
+#computer-score{
+    font-size: 3rem;
+    
+}
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    margin-top: 5rem;
+    font-size: 2rem;
+} 
+
+.score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;   
+}
+
+
+.msg-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;  /* vertical center */
+    margin-top: 2rem;
+    height: 100px;
+    border-radius: 20px;
+    /* background-color: aqua; optional; */
+}
+
+#msg {
+    display: inline-block; /* allows padding to work */
+    font-size: 20px;
+    background-color: rgb(15, 16, 16);
+    color: aliceblue;
+    font-weight: bold;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+
+
+
